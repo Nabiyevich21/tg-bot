@@ -1,0 +1,5 @@
+asyncio~=3.4.3
+aiogram~=3.17.0
+aiogram
+requests
+asyncio
