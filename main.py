@@ -12,7 +12,6 @@ bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
 KANALLAR = [
-    {"id": "@UZSportLife", "name": "UZSportLife", "url": "https://t.me/UZSportLife"},
     {"id": "@ZavqliMUZ", "name": "ZavqliMUZ", "url": "https://t.me/ZavqliMUZ"},
     {"id": "@kinobunker_uz", "name": "kinobunker_uz", "url": "https://t.me/kinobunker_uz"}
 ]
